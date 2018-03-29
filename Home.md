@@ -1,1 +1,3 @@
 Welcome to the rn-zendesk-chat wiki!
+
+The first release with iOS support is coming soon...
